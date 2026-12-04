@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confraternização de Natal NOC 2026 — Votação & Comunicados</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #060d18;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(220, 38, 38, 0.14) 0%, transparent 40%),
+                radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.14) 0%, transparent 42%),
+                radial-gradient(circle at 50% 85%, rgba(245, 158, 11, 0.08) 0%, transparent 50%),
+                linear-gradient(rgba(16, 185, 129, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(16, 185, 129, 0.03) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+            color: #f1f5f9;
+        }
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .progress-bar-fill {
+            transition: width 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes signalPulse {
+            0% { transform: scale(0.8); opacity: 0.9; }
+            100% { transform: scale(2.1); opacity: 0; }
+        }
+        .signal-ring {
+            transform-origin: 24px 10px;
+            animation: signalPulse 2.4s infinite ease-out;
+        }
+        .signal-ring-delay {
+            transform-origin: 24px 10px;
+            animation: signalPulse 2.4s infinite ease-out 1.2s;
+        }
+        @keyframes fiberTwinkle {
+            0%, 100% { opacity: 1; filter: drop-shadow(0 0 6px currentColor); }
+            50% { opacity: 0.35; filter: none; }
+        }
+        .twinkle-1 { animation: fiberTwinkle 1.8s infinite ease-in-out; }
+        .twinkle-2 { animation: fiberTwinkle 1.8s infinite ease-in-out 0.6s; }
+        .twinkle-3 { animation: fiberTwinkle 1.8s infinite ease-in-out 1.2s; }
+
+        .snowflake {
+            position: fixed;
+            top: -20px;
+            color: rgba(255, 255, 255, 0.28);
+            user-select: none;
+            pointer-events: none;
+            z-index: 1;
+            animation: snowfall linear infinite;
+        }
+        @keyframes snowfall {
+            0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
+            15% { opacity: 0.45; }
+            85% { opacity: 0.35; }
+            100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
+        }
+        .fiber-wire-flow {
+            stroke-dasharray: 12 8;
+            animation: dashFlow 3s linear infinite;
+        }
+        @keyframes dashFlow {
+            to { stroke-dashoffset: -40; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col relative overflow-x-hidden">
+
+    <!-- Container de Neve & Partículas Digitais -->
+    <div id="snow-container" aria-hidden="true"></div>
+
+    <!-- Cabeçalho Institucional Natal + NOC -->
+    <header class="bg-slate-950/85 backdrop-blur-md border-b border-emerald-500/25 sticky top-0 z-30 shadow-lg shadow-black/40">
+        <div class="w-full h-1.5 bg-gradient-to-r from-red-600 via-amber-400 to-emerald-500 opacity-90"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+                <!-- Logo SVG: Árvore de Natal / Torre de Transmissão -->
+                <div class="bg-gradient-to-br from-red-700/40 to-emerald-900/50 border border-amber-400/40 p-1.5 rounded-2xl shadow-inner shrink-0">
+                    <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="10" r="6" stroke="#FBBF24" stroke-width="1.5" class="signal-ring"/>
+                        <circle cx="24" cy="10" r="6" stroke="#34D399" stroke-width="1.5" class="signal-ring-delay"/>
+                        <polygon points="24,4 25.8,8.2 30.4,8.6 26.9,11.6 28,16 24,13.6 20,16 21.1,11.6 17.6,8.6 22.2,8.2" fill="#FBBF24" class="twinkle-1"/>
+                        <path d="M24 14L11 38H37L24 14Z" stroke="#10B981" stroke-width="2" fill="rgba(16, 185, 129, 0.15)"/>
+                        <line x1="17" y1="26" x2="31" y2="26" stroke="#34D399" stroke-width="1.5"/>
+                        <line x1="14" y1="32" x2="34" y2="32" stroke="#34D399" stroke-width="1.5"/>
+                        <rect x="21" y="38" width="6" height="5" rx="1" fill="#B45309"/>
+                        <circle cx="20" cy="24" r="2" fill="#EF4444" class="twinkle-1"/>
+                        <circle cx="28" cy="28" r="2" fill="#FBBF24" class="twinkle-2"/>
+                        <circle cx="18" cy="34" r="2" fill="#34D399" class="twinkle-3"/>
+                        <circle cx="29" cy="35" r="2" fill="#EF4444" class="twinkle-2"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="font-extrabold text-base sm:text-xl text-white tracking-tight leading-tight">
+                            Natal <span class="text-amber-400">NOC</span> 2026
+                        </h1>
+                        <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono font-semibold bg-emerald-950/90 text-emerald-300 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                            Sinal 100% Conectado
+                        </span>
+                    </div>
+                    <p class="text-xs text-slate-400 hidden sm:block">Escolha Oficial do Local da Confraternização & Mural de Avisos</p>
+                </div>
+            </div>
+
+            <!-- Status do Colaborador / Ações -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <div id="user-badge" class="hidden items-center gap-2 bg-slate-900/90 px-3 py-1.5 rounded-full border border-amber-400/30">
+                    <div class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
+                    <div class="text-xs">
+                        <span id="header-user-name" class="font-semibold text-white"></span>
+                        <span class="text-amber-300/90 ml-1 font-mono">(Mat: <span id="header-user-id"></span>)</span>
+                    </div>
+                </div>
+
+                <button id="btn-logout" onclick="logoutUser()" class="hidden items-center gap-1.5 text-xs sm:text-sm font-semibold text-rose-300 bg-rose-950/60 hover:bg-rose-900/80 border border-rose-500/30 px-3 py-2 rounded-xl transition-all cursor-pointer" title="Sair ou testar outra matrícula">
+                    <i data-lucide="log-out" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Sair / Trocar</span>
+                </button>
+
+                <button onclick="openAdminModal()" class="flex items-center gap-1.5 text-xs sm:text-sm font-medium text-slate-300 hover:text-amber-300 bg-slate-900/80 hover:bg-slate-800 px-3 py-2 rounded-xl border border-slate-700/80 transition-colors cursor-pointer" title="Acesso restrito à Comissão Organizadora">
+                    <i data-lucide="settings" class="w-4 h-4 text-amber-400"></i>
+                    <span class="hidden xs:inline">Comissão</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Faixa Decorativa de Fibra Óptica Natalina -->
+    <div class="w-full overflow-hidden pointer-events-none select-none opacity-80" aria-hidden="true">
+        <svg class="w-full h-7" viewBox="0 0 1200 32" preserveAspectRatio="none">
+            <path d="M0,6 Q150,26 300,6 T600,6 T900,6 T1200,6" fill="none" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.45" class="fiber-wire-flow"/>
+            <circle cx="75" cy="15" r="4" fill="#EF4444" class="twinkle-1"/>
+            <circle cx="225" cy="15" r="4" fill="#FBBF24" class="twinkle-2"/>
+            <circle cx="375" cy="15" r="4" fill="#10B981" class="twinkle-3"/>
+            <circle cx="525" cy="15" r="4" fill="#EF4444" class="twinkle-2"/>
+            <circle cx="675" cy="15" r="4" fill="#FBBF24" class="twinkle-1"/>
+            <circle cx="825" cy="15" r="4" fill="#10B981" class="twinkle-3"/>
+            <circle cx="975" cy="15" r="4" fill="#EF4444" class="twinkle-1"/>
+            <circle cx="1125" cy="15" r="4" fill="#FBBF24" class="twinkle-2"/>
+        </svg>
+    </div>
+
+    <!-- Container de Notificações (Toasts) -->
+    <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 relative z-10">
+        
+        <!-- Indicador de Carregamento Inicial -->
+        <div id="loading-overlay" class="flex flex-col items-center justify-center py-20">
+            <div class="w-12 h-12 border-4 border-emerald-500/30 border-t-amber-400 rounded-full animate-spin mb-4"></div>
+            <p class="text-emerald-300 font-mono text-sm">Estabelecendo link óptico com a urna de Natal...</p>
+        </div>
+
+        <!-- Grid Principal (2 Colunas em Desktop) -->
+        <div id="main-grid" class="hidden grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            
+            <!-- COLUNA ESQUERDA (7 colunas): Identificação, Urna e Placar ao Vivo -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="bg-slate-900/85 backdrop-blur-md rounded-2xl shadow-2xl shadow-black/50 border border-slate-800 overflow-hidden">
+                    
+                    <!-- Barra de Navegação entre Urna e Placar ao Vivo -->
+                    <div class="p-2 bg-slate-950/75 border-b border-slate-800 flex gap-2">
+                        <button id="tab-vote" onclick="switchTab('vote')" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-all cursor-pointer bg-gradient-to-r from-red-700 to-red-600 text-white shadow-md shadow-red-950/50">
+                            <i data-lucide="vote" class="w-4 h-4"></i>
+                            <span>Cédula de Votação</span>
+                        </button>
+                        <button id="tab-results" onclick="switchTab('results')" class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-all cursor-pointer text-slate-400 hover:text-white hover:bg-slate-800/60">
+                            <i data-lucide="bar-chart-3" class="w-4 h-4 text-amber-400"></i>
+                            <span>Placar ao Vivo</span>
+                            <span id="badge-total-votes" class="font-mono text-xs bg-amber-400/20 text-amber-300 border border-amber-400/30 px-2 py-0.5 rounded-full">0</span>
+                        </button>
+                    </div>
+
+                    <!-- CONTEÚDO DA ABA 1: IDENTIFICAÇÃO OU CÉDULA DE VOTAÇÃO -->
+                    <div id="view-vote" class="p-6 sm:p-8 animate-fade-in">
+                        
+                        <!-- Estado A: Colaborador NÃO Identificado (Tela de Login Simplificado) -->
+                        <div id="auth-section">
+                            <div class="mb-6">
+                                <div class="flex flex-wrap items-center gap-2 mb-3">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-red-950/90 text-red-300 border border-red-500/30">
+                                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-400"></i> Confraternização NOC
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-emerald-950/80 text-emerald-300 border border-emerald-500/30">
+                                        1 Voto por Matrícula
+                                    </span>
+                                </div>
+                                <h2 id="login-poll-heading" class="text-xl sm:text-2xl font-extrabold text-white leading-snug">
+                                    Confraternização de Natal NOC 2026 — Escolha o Local!
+                                </h2>
+                                <p class="text-slate-400 text-sm mt-1.5">
+                                    Identifique-se abaixo com seu <strong class="text-slate-200">Nome Completo</strong> e <strong class="text-amber-300">Matrícula</strong> para liberar sua cédula de votação.
+                                </p>
+                            </div>
+
+                            <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
+                                <div>
+                                    <label for="input-name" class="block text-sm font-semibold text-slate-300 mb-1.5">Nome Completo *</label>
+                                    <div class="relative">
+                                        <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                            <i data-lucide="user" class="w-5 h-5"></i>
+                                        </div>
+                                        <input type="text" id="input-name" required placeholder="Ex: Mariana Silva Costa" 
+                                            class="w-full pl-11 pr-4 py-3 bg-slate-950/90 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-all">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="input-matricula" class="block text-sm font-semibold text-slate-300 mb-1.5">Número de Matrícula *</label>
+                                    <div class="relative">
+                                        <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-amber-400">
+                                            <i data-lucide="hash" class="w-5 h-5"></i>
+                                        </div>
+                                        <input type="text" id="input-matricula" required placeholder="Ex: 50412" 
+                                            class="w-full pl-11 pr-4 py-3 bg-slate-950/90 border border-slate-700 rounded-xl text-white font-mono placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400 transition-all">
+                                    </div>
+                                    <p class="text-xs text-slate-400 mt-1.5 flex items-center gap-1.5">
+                                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                                        Validação instantânea: cada matrícula registra apenas 1 escolha.
+                                    </p>
+                                </div>
+
+                                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                    <button type="submit" class="flex-1 bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-slate-950 font-extrabold py-3.5 px-6 rounded-xl shadow-lg shadow-emerald-950/60 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                                        <span>Acessar Cédula de Natal</span>
+                                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                    </button>
+                                    <button type="button" onclick="switchTab('results')" class="sm:w-auto bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold py-3.5 px-5 rounded-xl transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                                        <i data-lucide="bar-chart-3" class="w-4 h-4 text-amber-400"></i>
+                                        <span>Placar Completo</span>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Prévia em Tempo Real direto antes do Login -->
+                            <div class="mt-8 pt-6 border-t border-slate-800">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                                        Parcial dos Locais (Antes de Votar)
+                                    </span>
+                                    <span id="login-preview-count" class="text-xs font-mono font-semibold text-emerald-300 bg-emerald-950/80 px-2.5 py-0.5 rounded-full border border-emerald-500/20">0 votos</span>
+                                </div>
+                                <div id="login-preview-bars" class="space-y-3"></div>
+                            </div>
+                        </div>
+
+                        <!-- Estado B: Colaborador Identificado (Cédula ou Comprovante) -->
+                        <div id="ballot-section" class="hidden">
+                            <div class="bg-gradient-to-r from-slate-950 to-emerald-950/40 border border-emerald-500/30 rounded-xl p-4 mb-6 flex flex-wrap items-center justify-between gap-3">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-red-600 to-amber-500 text-white flex items-center justify-center font-extrabold text-sm shadow-md" id="user-initials">
+                                        NC
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-white" id="ballot-user-name">Colaborador</p>
+                                        <p class="text-xs text-slate-300">Matrícula: <span id="ballot-user-id" class="font-mono font-bold text-amber-400">0000</span></p>
+                                    </div>
+                                </div>
+                                <button onclick="logoutUser()" class="text-xs font-semibold text-rose-300 hover:text-white bg-rose-950/60 hover:bg-rose-800/80 border border-rose-500/30 px-3 py-1.5 rounded-lg transition-colors cursor-pointer">
+                                    Sair / Trocar Matrícula
+                                </button>
+                            </div>
+
+                            <!-- Sub-estado B1: Ainda NÃO votou -->
+                            <div id="voting-form-container">
+                                <div class="mb-5">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+                                        <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Selecione o Destino da Festa
+                                    </span>
+                                    <h2 id="poll-question-title" class="text-xl sm:text-2xl font-extrabold text-white mt-1"></h2>
+                                    <p id="poll-question-desc" class="text-sm text-slate-400 mt-1"></p>
+                                </div>
+
+                                <div id="voting-options-list" class="space-y-3 mb-6"></div>
+
+                                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-800">
+                                    <p class="text-xs text-slate-400 flex items-center gap-1.5">
+                                        <i data-lucide="lock" class="w-3.5 h-3.5 text-amber-400"></i>
+                                        Voto único e definitivo vinculado à sua matrícula.
+                                    </p>
+                                    <button id="btn-submit-vote" onclick="submitVote()" disabled class="w-full sm:w-auto bg-gradient-to-r from-red-600 to-amber-500 disabled:from-slate-800 disabled:to-slate-800 disabled:text-slate-500 disabled:cursor-not-allowed hover:from-red-500 hover:to-amber-400 text-white font-extrabold py-3.5 px-8 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                                        <span>Confirmar Meu Voto</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Sub-estado B2: JÁ VOTOU (Comprovante + Bloqueio) -->
+                            <div id="already-voted-container" class="hidden text-center py-6">
+                                <div class="w-16 h-16 bg-emerald-500/20 border border-emerald-400/40 text-emerald-400 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-emerald-950/50">
+                                    <i data-lucide="badge-check" class="w-9 h-9"></i>
+                                </div>
+                                <span class="inline-block text-xs font-mono font-bold uppercase tracking-wider text-amber-400 bg-amber-950/60 border border-amber-500/30 px-3 py-1 rounded-full mb-2">
+                                    Transmissão Confirmada
+                                </span>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white">Voto Registrado com Sucesso!</h3>
+                                <p class="text-sm text-slate-300 max-w-md mx-auto mt-2">
+                                    A matrícula <span id="receipt-matricula" class="font-mono font-bold text-amber-400"></span> já registrou sua escolha. Para garantir a lisura da votação, não é permitido votar novamente com esta matrícula.
+                                </p>
+                                
+                                <div class="mt-6 bg-slate-950/90 border border-emerald-500/30 rounded-xl p-4 max-w-md mx-auto text-left">
+                                    <div class="flex justify-between text-xs text-slate-400 mb-1.5">
+                                        <span class="font-semibold text-emerald-400">Comprovante Digital</span>
+                                        <span id="receipt-time" class="font-mono"></span>
+                                    </div>
+                                    <p class="text-sm font-semibold text-white">Local escolhido: <span id="receipt-choice" class="text-amber-300 block mt-0.5"></span></p>
+                                </div>
+
+                                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                                    <button onclick="switchTab('results')" class="bg-emerald-600 hover:bg-emerald-500 text-slate-950 font-extrabold py-3 px-6 rounded-xl transition-colors flex items-center gap-2 cursor-pointer">
+                                        <i data-lucide="bar-chart-2" class="w-4 h-4"></i>
+                                        <span>Ver Placar ao Vivo</span>
+                                    </button>
+                                    <button onclick="logoutUser()" class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold py-3 px-5 rounded-xl transition-colors cursor-pointer">
+                                        Sair / Trocar Matrícula
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CONTEÚDO DA ABA 2: PLACAR AO VIVO / RESULTADOS -->
+                    <div id="view-results" class="hidden p-6 sm:p-8 animate-fade-in">
+                        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+                            <div>
+                                <div class="flex items-center gap-2 mb-1.5">
+                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-950 text-emerald-300 border border-emerald-500/30">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Telemetria ao Vivo
+                                    </span>
+                                    <span class="text-xs text-slate-400">Ranking atualizado em tempo real</span>
+                                </div>
+                                <h2 id="results-question-title" class="text-xl sm:text-2xl font-extrabold text-white"></h2>
+                            </div>
+                            <div class="bg-gradient-to-br from-red-900/80 to-slate-950 border border-amber-400/40 text-white px-4 py-2.5 rounded-xl text-center min-w-[115px] shadow-md">
+                                <span id="results-total-count" class="block text-2xl font-extrabold font-mono text-amber-400 leading-none">0</span>
+                                <span class="text-[11px] text-slate-300 uppercase tracking-wider mt-1 block">Votos Totais</span>
+                            </div>
+                        </div>
+
+                        <div id="results-bars-container" class="space-y-4 mb-8"></div>
+
+                        <div class="border-t border-slate-800 pt-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                                    <i data-lucide="users" class="w-4 h-4 text-emerald-400"></i>
+                                    <span>Lista de Presença na Urna (Voto Secreto)</span>
+                                </h3>
+                                <span class="text-xs text-slate-400">Colaboradores que já votaram</span>
+                            </div>
+                            <div id="voters-log-list" class="flex flex-wrap gap-2">
+                                <span class="text-xs text-slate-500 italic">Nenhum voto registrado ainda.</span>
+                            </div>
+                        </div>
+
+                        <div id="results-cta-vote" class="mt-6 pt-5 border-t border-slate-800 flex justify-end">
+                            <button onclick="switchTab('vote')" class="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-amber-500 text-white font-bold py-2.5 px-5 rounded-xl text-sm transition-all flex items-center gap-2 cursor-pointer shadow-md">
+                                <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                                <span>Ir para Cédula de Votação</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- COLUNA DIREITA (5 colunas): Mural de Avisos & Comunicados NOC -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="bg-slate-900/85 backdrop-blur-md rounded-2xl shadow-2xl shadow-black/50 border border-slate-800 overflow-hidden">
+                    <div class="bg-gradient-to-r from-red-900/90 via-red-950 to-emerald-950/90 border-b border-amber-400/25 px-6 py-4 flex items-center justify-between">
+                        <div class="flex items-center gap-3 text-white">
+                            <div class="bg-amber-400/20 border border-amber-400/40 text-amber-300 p-2 rounded-xl">
+                                <i data-lucide="radio-tower" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-extrabold text-base leading-tight">Boletim & Mural de Avisos</h2>
+                                <p class="text-xs text-amber-200/80">Comunicados da Comissão de Festas</p>
+                            </div>
+                        </div>
+                        <span id="announcements-count" class="bg-amber-400/20 text-amber-300 border border-amber-400/30 font-mono text-xs font-bold px-2.5 py-1 rounded-full">0</span>
+                    </div>
+
+                    <div id="announcements-list" class="p-5 space-y-4 max-h-[600px] overflow-y-auto"></div>
+                </div>
+
+                <!-- Card Informativo Temático -->
+                <div class="bg-gradient-to-br from-emerald-950/60 to-slate-900/90 border border-emerald-500/25 rounded-2xl p-5">
+                    <h3 class="text-sm font-bold text-emerald-300 flex items-center gap-2 mb-2.5">
+                        <i data-lucide="wifi" class="w-4 h-4 text-amber-400"></i>
+                        <span>Protocolo da Votação Natalina</span>
+                    </h3>
+                    <ul class="text-xs text-slate-300 space-y-2.5 leading-relaxed">
+                        <li class="flex items-start gap-2">
+                            <span class="font-mono font-bold text-amber-400">01.</span>
+                            <span>Acompanhe o <strong class="text-white">Placar ao Vivo</strong> a qualquer momento, antes ou depois de registrar seu voto.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="font-mono font-bold text-amber-400">02.</span>
+                            <span>Informe seu <strong class="text-white">Nome Completo</strong> e <strong class="text-white">Matrícula</strong> para autenticar sua cédula.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="font-mono font-bold text-amber-400">03.</span>
+                            <span>Cada matrícula possui direito a <strong class="text-emerald-300">1 (um) voto único</strong> e intransferível.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-slate-950/90 border-t border-slate-800/80 py-5 mt-12 relative z-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+            <p>🎄 Confraternização de Natal NOC 2026 — Conectando Pessoas & Celebrando Conquistas.</p>
+            <p class="flex items-center gap-1.5 text-slate-500">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-500"></i>
+                <span>Portal Oficial — Acesso Administrativo Restrito</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL DA ÁREA DO ADMINISTRADOR (COMISSÃO DE FESTAS)                   -->
+    <!-- ===================================================================== -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-slate-900 text-slate-100 rounded-2xl shadow-2xl border border-slate-700 max-w-2xl w-full overflow-hidden my-8 animate-fade-in">
+            
+            <!-- Cabeçalho Modal Admin -->
+            <div class="bg-gradient-to-r from-red-900 to-slate-950 border-b border-slate-800 px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-amber-400"></i>
+                    <h3 class="font-extrabold text-lg text-white">Painel da Comissão de Festas</h3>
+                </div>
+                <button onclick="closeAdminModal()" class="text-slate-400 hover:text-white p-1 rounded-lg transition-colors cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Tela de Senha do Admin -->
+            <div id="admin-login-view" class="p-6 sm:p-8">
+                <p class="text-sm text-slate-300 mb-4">Digite a credencial da comissão organizadora para gerenciar os comunicados do mural, editar os locais concorrentes ou configurar o Google Sheets.</p>
+                <form onsubmit="verifyAdminPassword(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-400 mb-1.5">Chave de Acesso</label>
+                        <input type="password" id="admin-password-input" placeholder="••••••••••••••••" autocomplete="current-password" required
+                            class="w-full px-4 py-3 bg-slate-950 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeAdminModal()" class="px-4 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800 rounded-xl cursor-pointer">Cancelar</button>
+                        <button type="submit" class="px-6 py-2.5 text-sm font-bold bg-emerald-600 hover:bg-emerald-500 text-slate-950 rounded-xl cursor-pointer">Autenticar</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Painel Completo do Admin (Autenticado) -->
+            <div id="admin-dashboard-view" class="hidden">
+                <!-- Sub-abas Admin -->
+                <div class="flex border-b border-slate-800 bg-slate-950/60 px-6 pt-3 gap-5 overflow-x-auto">
+                    <button id="admin-tab-notices" onclick="switchAdminTab('notices')" class="pb-3 text-sm font-bold border-b-2 border-amber-400 text-amber-400 cursor-pointer shrink-0">
+                        Mural de Avisos
+                    </button>
+                    <button id="admin-tab-poll" onclick="switchAdminTab('poll')" class="pb-3 text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-white cursor-pointer shrink-0">
+                        Locais & Pauta
+                    </button>
+                    <button id="admin-tab-sheets" onclick="switchAdminTab('sheets')" class="pb-3 text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-white cursor-pointer shrink-0">
+                        Google Sheets
+                    </button>
+                    <button id="admin-tab-data" onclick="switchAdminTab('data')" class="pb-3 text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-white cursor-pointer shrink-0">
+                        Exportar & Zerar Urna
+                    </button>
+                </div>
+
+                <div class="p-6 max-h-[70vh] overflow-y-auto">
+                    
+                    <!-- ABA ADMIN 1: AVISOS E COMUNICADOS -->
+                    <div id="admin-panel-notices" class="space-y-6">
+                        <form id="admin-notice-form" onsubmit="saveNotice(event)" class="bg-slate-950/80 p-4 rounded-xl border border-slate-800 space-y-3">
+                            <input type="hidden" id="edit-notice-id">
+                            <div class="flex items-center justify-between">
+                                <h4 id="notice-form-title" class="text-sm font-bold text-amber-400">Novo Comunicado Natalino</h4>
+                                <button type="button" id="btn-cancel-edit-notice" onclick="resetNoticeForm()" class="hidden text-xs text-rose-400 hover:underline cursor-pointer">Cancelar edição</button>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <div class="sm:col-span-2">
+                                    <input type="text" id="notice-title" required placeholder="Título do aviso (ex: Dress Code Natalino)" class="w-full px-3 py-2 text-sm bg-slate-900 border border-slate-700 rounded-lg text-white">
+                                </div>
+                                <div>
+                                    <select id="notice-tag" class="w-full px-3 py-2 text-sm bg-slate-900 border border-slate-700 rounded-lg text-white">
+                                        <option value="Importante">Importante</option>
+                                        <option value="Logística">Logística</option>
+                                        <option value="Informativo">Informativo</option>
+                                        <option value="Urgente">Urgente</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <textarea id="notice-content" rows="3" required placeholder="Escreva os detalhes do comunicado..." class="w-full px-3 py-2 text-sm bg-slate-900 border border-slate-700 rounded-lg text-white"></textarea>
+                            </div>
+                            <div class="flex justify-end">
+                                <button type="submit" class="bg-emerald-600 hover:bg-emerald-500 text-slate-950 text-xs font-extrabold px-4 py-2.5 rounded-lg transition-colors cursor-pointer">
+                                    Publicar Comunicado
+                                </button>
+                            </div>
+                        </form>
+
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-slate-400 mb-3">Avisos Ativos no Mural</h4>
+                            <div id="admin-notices-list" class="space-y-2.5"></div>
+                        </div>
+                    </div>
+
+                    <!-- ABA ADMIN 2: CONFIGURAR PAUTA E LOCAIS -->
+                    <div id="admin-panel-poll" class="hidden space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Título da Votação</label>
+                            <input type="text" id="admin-poll-question" class="w-full px-3 py-2.5 text-sm bg-slate-950 border border-slate-700 rounded-xl text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Descrição / Instruções</label>
+                            <textarea id="admin-poll-desc" rows="2" class="w-full px-3 py-2 text-sm bg-slate-950 border border-slate-700 rounded-xl text-white"></textarea>
+                        </div>
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <label class="block text-xs font-bold uppercase text-slate-400">Locais Concorrentes</label>
+                                <button type="button" onclick="addAdminOptionField()" class="text-xs font-bold text-emerald-400 hover:underline flex items-center gap-1 cursor-pointer">
+                                    <i data-lucide="plus" class="w-3.5 h-3.5"></i> Adicionar Local
+                                </button>
+                            </div>
+                            <div id="admin-options-container" class="space-y-2"></div>
+                        </div>
+                        <div class="pt-3 border-t border-slate-800 flex justify-end">
+                            <button onclick="savePollConfig()" class="bg-emerald-600 hover:bg-emerald-500 text-slate-950 text-sm font-extrabold px-5 py-2.5 rounded-xl cursor-pointer">
+                                Salvar Alterações
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- ABA ADMIN 3: INTEGRAÇÃO GOOGLE SHEETS -->
+                    <div id="admin-panel-sheets" class="hidden space-y-4">
+                        <div class="bg-emerald-950/40 border border-emerald-500/30 rounded-xl p-4">
+                            <div class="flex items-center justify-between gap-2 mb-1">
+                                <h4 class="text-sm font-bold text-emerald-300 flex items-center gap-2">
+                                    <i data-lucide="sheet" class="w-4 h-4 text-emerald-400"></i>
+                                    <span>Conexão com Planilha Google Sheets</span>
+                                </h4>
+                                <span id="sheets-status-badge" class="text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300">Não configurado</span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Cole abaixo a <strong>URL do App da Web</strong> gerada no Google Apps Script da sua planilha. Todos os votos, avisos e configurações passarão a ser gravados e lidos diretamente no Google Sheets em tempo real.
+                            </p>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-1.5">URL do Web App (Google Apps Script)</label>
+                            <input type="url" id="admin-sheets-url" placeholder="https://script.google.com/macros/s/AKfycb.../exec" 
+                                class="w-full px-3.5 py-2.5 text-sm font-mono bg-slate-950 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-800">
+                            <button type="button" onclick="syncFromGoogleSheets(true)" class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold px-4 py-2.5 rounded-xl flex items-center gap-2 cursor-pointer">
+                                <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-amber-400"></i>
+                                <span>Testar & Sincronizar Agora</span>
+                            </button>
+                            <button type="button" onclick="saveSheetsUrl()" class="bg-emerald-600 hover:bg-emerald-500 text-slate-950 text-xs font-extrabold px-5 py-2.5 rounded-xl cursor-pointer">
+                                Salvar URL da Planilha
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- ABA ADMIN 4: EXPORTAR E RESETAR -->
+                    <div id="admin-panel-data" class="hidden space-y-5">
+                        <div class="bg-slate-950/80 p-4 rounded-xl border border-slate-800 flex items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-sm font-bold text-white">Exportar Relatório da Votação (CSV)</h4>
+                                <p class="text-xs text-slate-400 mt-0.5">Baixe a planilha com o ranking dos locais e a lista de matrículas participantes.</p>
+                            </div>
+                            <button onclick="exportResultsCSV()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold px-4 py-2.5 rounded-xl flex items-center gap-2 shrink-0 cursor-pointer">
+                                <i data-lucide="download" class="w-4 h-4"></i>
+                                <span>Baixar CSV</span>
+                            </button>
+                        </div>
+
+                        <div class="bg-rose-950/40 p-4 rounded-xl border border-rose-500/30">
+                            <h4 class="text-sm font-bold text-rose-300">Zerar Urna (Resetar Votos para Testes)</h4>
+                            <p class="text-xs text-rose-200/80 mt-1 mb-3">Apaga todos os votos computados e libera todas as matrículas novamente. Os avisos e locais configurados serão mantidos.</p>
+                            
+                            <button id="btn-ask-reset" onclick="showResetConfirm()" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl cursor-pointer">
+                                Limpar Todos os Votos
+                            </button>
+
+                            <div id="reset-sure-actions" class="hidden items-center gap-2 mt-2">
+                                <span class="text-xs font-bold text-rose-300">Tem certeza?</span>
+                                <button onclick="confirmResetVotes()" class="bg-rose-700 hover:bg-rose-800 text-white text-xs font-bold px-3 py-1.5 rounded-lg cursor-pointer">Sim, zerar agora</button>
+                                <button onclick="cancelResetConfirm()" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold px-3 py-1.5 rounded-lg cursor-pointer">Cancelar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Google Sheets + Lógica da Aplicação -->
+    <script type="module">
+        // =====================================================================
+        // CONFIGURAÇÃO DO GOOGLE SHEETS (COLE SUA URL DO APPS SCRIPT AQUI)
+        // =====================================================================
+        const DEFAULT_GOOGLE_SHEETS_URL = ""; // Ex: "https://script.google.com/macros/s/SEU_ID/exec"
+
+        // Credencial interna da Comissão de Festas (ConfraNOC@2026)
+        const _COMISSAO_ACCESS_SIG = [18, 62, 63, 55, 35, 48, 31, 30, 18, 17, 99, 97, 99, 103];
+        const _COMISSAO_SIG_MASK = 81;
+
+        const LOCAL_STORAGE_KEY = "natal_noc_2026_state_v2";
+        const SHEETS_URL_STORAGE_KEY = "natal_noc_2026_sheets_url";
+
+        let sheetsWebAppUrl = DEFAULT_GOOGLE_SHEETS_URL || localStorage.getItem(SHEETS_URL_STORAGE_KEY) || "https://script.google.com/macros/s/AKfycbxwSgup808Kr8XoG-UpHqp73gj9zBYJytcE-uqIGAu3xfty3pjIrA1RTF8RO1GtaNo/exec";
+        let syncIntervalId = null;
+
+        // Estado Inicial Temático: Confraternização de Natal NOC 2026
+        const DEFAULT_STATE = {
+            poll: {
+                question: "Confraternização de Natal NOC 2026 — Escolha o Local!",
+                description: "Vote no seu destino favorito para celebrarmos as metas e conexões deste ano. O local mais votado será anunciado oficialmente pela comissão.",
+                options: [
+                    { id: "opt_1", text: "Chácara Fibra Verde — Churrasco, Piscina e Música ao Vivo" },
+                    { id: "opt_2", text: "Espaço Torre & Luz — Jantar Temático de Natal com DJ" },
+                    { id: "opt_3", text: "Restaurante Sinal Dourado — Rodízio Completo e Open Bar" },
+                    { id: "opt_4", text: "Clube Alta Frequência — Festa Sunset com Banda e Buffet" }
+                ]
+            },
+            votes: {},
+            notices: [
+                {
+                    id: "not_1",
+                    title: "Prazo de Votação",
+                    tag: "Urgente",
+                    date: "04/12/2026",
+                    content: "Registre seu voto até sexta-feira às 18h para definirmos o local oficial da nossa festa de fim de ano."
+                },
+                {
+                    id: "not_2",
+                    title: "Logística & Transporte",
+                    tag: "Logística",
+                    date: "04/12/2026",
+                    content: "Haverá fretado saindo da sede do NOC às 19h no dia do evento."
+                },
+                {
+                    id: "not_3",
+                    title: "Convidados & Dress Code",
+                    tag: "Importante",
+                    date: "03/12/2026",
+                    content: "Cada colaborador poderá levar 1 acompanhante. Confirme no RH após o encerramento da enquete. Sugestão de traje: Esporte Fino com um toque natalino (vermelho, verde ou dourado)!"
+                }
+            ]
+        };
+
+        let appState = loadFromLocalFallback();
+        let loggedVoter = null;
+        let selectedOptionId = null;
+        let isAdminAuthenticated = false;
+
+        function loadFromLocalFallback() {
+            try {
+                const saved = localStorage.getItem(LOCAL_STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (parsed && parsed.poll && Array.isArray(parsed.poll.options)) {
+                        return parsed;
+                    }
+                }
+            } catch (e) {}
+            return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        }
+
+        function saveToLocalFallback(state) {
+            try {
+                localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(state));
+            } catch (e) {}
+        }
+
+        // Inicialização de Flocos de Neve Sutis
+        function initSnowflakes() {
+            const container = document.getElementById('snow-container');
+            const symbols = ['❄', '✦', '•', '❅'];
+            for (let i = 0; i < 22; i++) {
+                const flake = document.createElement('div');
+                flake.className = 'snowflake';
+                flake.textContent = symbols[i % symbols.length];
+                flake.style.left = Math.random() * 100 + 'vw';
+                flake.style.fontSize = (Math.random() * 10 + 9) + 'px';
+                flake.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                flake.style.animationDelay = (Math.random() * 8) + 's';
+                container.appendChild(flake);
+            }
+        }
+
+        // Inicialização Principal
+        async function initApp() {
+            initSnowflakes();
+            lucide.createIcons();
+
+            if (sheetsWebAppUrl) {
+                await syncFromGoogleSheets(false);
+                startAutoSync();
+            }
+            finishLoading();
+        }
+
+        function startAutoSync() {
+            if (syncIntervalId) clearInterval(syncIntervalId);
+            if (!sheetsWebAppUrl) return;
+            syncIntervalId = setInterval(() => {
+                syncFromGoogleSheets(false);
+            }, 15000);
+        }
+
+        // Leitura do estado completo direto do Google Sheets (GET)
+        window.syncFromGoogleSheets = async function(showFeedback = false) {
+            if (!sheetsWebAppUrl) {
+                if (showFeedback) showToast("Informe a URL do Google Apps Script primeiro.", "error");
+                return false;
+            }
+            try {
+                const res = await fetch(sheetsWebAppUrl + "?action=getState&t=" + Date.now(), {
+                    method: "GET",
+                    redirect: "follow"
+                });
+                const data = await res.json();
+                if (data && data.status === "ok") {
+                    appState = {
+                        poll: (data.poll && Array.isArray(data.poll.options) && data.poll.options.length > 0) ? data.poll : appState.poll,
+                        votes: data.votes || {},
+                        notices: Array.isArray(data.notices) ? data.notices : appState.notices
+                    };
+                    saveToLocalFallback(appState);
+                    renderAll();
+                    updateSheetsStatusBadge(true);
+                    if (showFeedback) showToast("Sincronizado com o Google Sheets com sucesso!", "success");
+                    return true;
+                }
+            } catch (err) {
+                console.warn("Erro ao ler Google Sheets:", err);
+                updateSheetsStatusBadge(false);
+                if (showFeedback) showToast("Não foi possível conectar à planilha. Verifique a URL e as permissões.", "error");
+            }
+            return false;
+        };
+
+        // Envio de ações/gravação para o Google Sheets (POST text/plain)
+        async function postToGoogleSheets(payload) {
+            if (!sheetsWebAppUrl) return { status: "local_only" };
+            try {
+                const res = await fetch(sheetsWebAppUrl, {
+                    method: "POST",
+                    redirect: "follow",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body: JSON.stringify(payload)
+                });
+                const result = await res.json();
+                updateSheetsStatusBadge(true);
+                return result;
+            } catch (err) {
+                console.warn("Falha ao enviar para Google Sheets:", err);
+                updateSheetsStatusBadge(false);
+                return { status: "error", message: err.message };
+            }
+        }
+
+        function updateSheetsStatusBadge(connected) {
+            const badge = document.getElementById('sheets-status-badge');
+            if (!badge) return;
+            if (!sheetsWebAppUrl) {
+                badge.textContent = "Não configurado (Modo Local)";
+                badge.className = "text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300";
+            } else if (connected) {
+                badge.textContent = "Conectado ao Sheets";
+                badge.className = "text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40";
+            } else {
+                badge.textContent = "Erro de conexão";
+                badge.className = "text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-red-500/20 text-red-300 border border-red-500/40";
+            }
+        }
+
+        async function saveStateToCloud(newState, sheetsActionPayload = null) {
+            appState = newState;
+            saveToLocalFallback(appState);
+            renderAll();
+
+            if (sheetsWebAppUrl && sheetsActionPayload) {
+                const res = await postToGoogleSheets(sheetsActionPayload);
+                if (res && res.status === "duplicate") {
+                    showToast("Esta matrícula já votou na planilha!", "error");
+                    await syncFromGoogleSheets(false);
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        function finishLoading() {
+            document.getElementById('loading-overlay').classList.add('hidden');
+            const grid = document.getElementById('main-grid');
+            grid.classList.remove('hidden');
+            grid.classList.add('grid');
+            renderAll();
+        }
+
+        // =====================================================================
+        // RENDERIZAÇÃO DA INTERFACE
+        // =====================================================================
+        function renderAll() {
+            renderHeaderUser();
+            renderVotingArea();
+            renderResultsArea();
+            renderAnnouncements();
+            if (isAdminAuthenticated) {
+                renderAdminNoticesList();
+            }
+            lucide.createIcons();
+        }
+
+        function renderHeaderUser() {
+            const badge = document.getElementById('user-badge');
+            const logoutBtn = document.getElementById('btn-logout');
+            if (loggedVoter) {
+                badge.classList.remove('hidden');
+                badge.classList.add('flex');
+                logoutBtn.classList.remove('hidden');
+                logoutBtn.classList.add('flex');
+                document.getElementById('header-user-name').textContent = loggedVoter.name.split(' ')[0];
+                document.getElementById('header-user-id').textContent = loggedVoter.matricula;
+            } else {
+                badge.classList.add('hidden');
+                badge.classList.remove('flex');
+                logoutBtn.classList.add('hidden');
+                logoutBtn.classList.remove('flex');
+            }
+        }
+
+        function renderVotingArea() {
+            const authSection = document.getElementById('auth-section');
+            const ballotSection = document.getElementById('ballot-section');
+
+            document.getElementById('login-poll-heading').textContent = appState.poll.question;
+
+            const totalVotes = Object.keys(appState.votes).length;
+            document.getElementById('login-preview-count').textContent = `${totalVotes} ${totalVotes === 1 ? 'voto' : 'votos'}`;
+            
+            const previewBars = document.getElementById('login-preview-bars');
+            previewBars.innerHTML = appState.poll.options.map((opt, idx) => {
+                const count = Object.values(appState.votes).filter(v => v.optionId === opt.id).length;
+                const pct = totalVotes > 0 ? Math.round((count / totalVotes) * 100) : 0;
+                const barColors = [
+                    'from-emerald-500 to-emerald-400',
+                    'from-red-500 to-amber-400',
+                    'from-amber-500 to-yellow-400',
+                    'from-teal-500 to-emerald-400'
+                ];
+                const barGrad = barColors[idx % barColors.length];
+                return `
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-slate-300 font-medium truncate pr-2">${escapeHtml(opt.text)}</span>
+                            <span class="font-mono font-bold text-amber-300 shrink-0">${pct}% (${count})</span>
+                        </div>
+                        <div class="w-full bg-slate-950 border border-slate-800 h-2 rounded-full overflow-hidden">
+                            <div class="bg-gradient-to-r ${barGrad} h-full rounded-full progress-bar-fill" style="width: ${pct}%"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (!loggedVoter) {
+                authSection.classList.remove('hidden');
+                ballotSection.classList.add('hidden');
+                return;
+            }
+
+            authSection.classList.add('hidden');
+            ballotSection.classList.remove('hidden');
+
+            const initials = loggedVoter.name.trim().split(' ').map(n => n[0]).slice(0, 2).join('').toUpperCase();
+            document.getElementById('user-initials').textContent = initials || 'NC';
+            document.getElementById('ballot-user-name').textContent = loggedVoter.name;
+            document.getElementById('ballot-user-id').textContent = loggedVoter.matricula;
+
+            const existingVote = appState.votes[loggedVoter.matricula];
+            const formContainer = document.getElementById('voting-form-container');
+            const votedContainer = document.getElementById('already-voted-container');
+
+            if (existingVote) {
+                formContainer.classList.add('hidden');
+                votedContainer.classList.remove('hidden');
+                document.getElementById('receipt-matricula').textContent = loggedVoter.matricula;
+                document.getElementById('receipt-time').textContent = existingVote.timestamp || 'Registrado';
+                const chosenOpt = appState.poll.options.find(o => o.id === existingVote.optionId);
+                document.getElementById('receipt-choice').textContent = chosenOpt ? chosenOpt.text : (existingVote.optionText || 'Local registrado');
+            } else {
+                formContainer.classList.remove('hidden');
+                votedContainer.classList.add('hidden');
+                document.getElementById('poll-question-title').textContent = appState.poll.question;
+                document.getElementById('poll-question-desc').textContent = appState.poll.description || '';
+
+                const optionsList = document.getElementById('voting-options-list');
+                optionsList.innerHTML = appState.poll.options.map(opt => {
+                    const isSelected = selectedOptionId === opt.id;
+                    const parts = opt.text.split('—');
+                    const placeName = parts[0].trim();
+                    const placeDetails = parts.length > 1 ? parts.slice(1).join('—').trim() : '';
+
+                    return `
+                        <div onclick="selectOption('${opt.id}')" 
+                            class="p-4 rounded-xl border-2 transition-all cursor-pointer flex items-center justify-between gap-3 ${isSelected ? 'border-amber-400 bg-gradient-to-r from-red-950/60 to-emerald-950/60 shadow-lg shadow-amber-950/20' : 'border-slate-800 hover:border-emerald-500/50 bg-slate-950/70'}">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 ${isSelected ? 'border-amber-400 bg-amber-400' : 'border-slate-600'}">
+                                    ${isSelected ? '<div class="w-2 h-2 rounded-full bg-slate-950"></div>' : ''}
+                                </div>
+                                <div>
+                                    <span class="block font-bold text-sm sm:text-base ${isSelected ? 'text-amber-300' : 'text-white'}">${escapeHtml(placeName)}</span>
+                                    ${placeDetails ? `<span class="block text-xs ${isSelected ? 'text-slate-200' : 'text-slate-400'} mt-0.5">${escapeHtml(placeDetails)}</span>` : ''}
+                                </div>
+                            </div>
+                            ${isSelected ? '<span class="text-xs font-extrabold text-slate-950 bg-amber-400 px-2.5 py-1 rounded-full shrink-0">Escolhido</span>' : ''}
+                        </div>
+                    `;
+                }).join('');
+
+                const submitBtn = document.getElementById('btn-submit-vote');
+                submitBtn.disabled = !selectedOptionId;
+                submitBtn.innerHTML = '<i data-lucide="check-circle-2" class="w-5 h-5"></i><span>Confirmar Meu Voto</span>';
+            }
+        }
+
+        function renderResultsArea() {
+            const votesArray = Object.values(appState.votes);
+            const totalVotes = votesArray.length;
+
+            document.getElementById('badge-total-votes').textContent = totalVotes;
+            document.getElementById('results-total-count').textContent = totalVotes;
+            document.getElementById('results-question-title').textContent = appState.poll.question;
+
+            const optionStats = appState.poll.options.map(opt => {
+                const count = votesArray.filter(v => v.optionId === opt.id).length;
+                const pct = totalVotes > 0 ? ((count / totalVotes) * 100).toFixed(1) : 0;
+                return { ...opt, count, pct: Number(pct) };
+            });
+
+            const maxVotes = Math.max(...optionStats.map(o => o.count), 0);
+
+            const barsContainer = document.getElementById('results-bars-container');
+            barsContainer.innerHTML = optionStats.map(opt => {
+                const isLeading = totalVotes > 0 && opt.count === maxVotes;
+                const parts = opt.text.split('—');
+                const placeName = parts[0].trim();
+                const placeDetails = parts.length > 1 ? parts.slice(1).join('—').trim() : '';
+
+                return `
+                    <div class="p-4 rounded-xl border transition-all ${isLeading ? 'border-amber-400/50 bg-gradient-to-r from-red-950/40 via-slate-900 to-emerald-950/40 shadow-md' : 'border-slate-800 bg-slate-950/60'}">
+                        <div class="flex flex-wrap items-start justify-between gap-2 mb-2.5">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-bold text-sm sm:text-base text-white">${escapeHtml(placeName)}</span>
+                                    ${isLeading ? '<span class="text-[11px] font-extrabold bg-amber-400 text-slate-950 px-2.5 py-0.5 rounded-full flex items-center gap-1">★ Líder</span>' : ''}
+                                </div>
+                                ${placeDetails ? `<p class="text-xs text-slate-400 mt-0.5">${escapeHtml(placeDetails)}</p>` : ''}
+                            </div>
+                            <div class="text-right shrink-0">
+                                <span class="font-extrabold font-mono text-base ${isLeading ? 'text-amber-400' : 'text-emerald-300'}">${opt.pct}%</span>
+                                <span class="text-xs text-slate-400 block">${opt.count} ${opt.count === 1 ? 'voto' : 'votos'}</span>
+                            </div>
+                        </div>
+                        <div class="w-full bg-slate-950 border border-slate-800 h-3.5 rounded-full overflow-hidden">
+                            <div class="${isLeading ? 'bg-gradient-to-r from-red-500 via-amber-400 to-emerald-400' : 'bg-gradient-to-r from-emerald-700 to-emerald-500'} h-full rounded-full progress-bar-fill" style="width: ${opt.pct}%"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const logList = document.getElementById('voters-log-list');
+            if (votesArray.length === 0) {
+                logList.innerHTML = '<span class="text-xs text-slate-500 italic">Nenhum voto registrado ainda. Seja o primeiro a votar!</span>';
+            } else {
+                const recent = votesArray.slice().reverse();
+                logList.innerHTML = recent.map(v => `
+                    <span class="inline-flex items-center gap-1.5 bg-slate-950 border border-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-lg">
+                        <i data-lucide="check-circle" class="w-3 h-3 text-emerald-400"></i>
+                        <span class="font-medium">${escapeHtml(v.name)}</span>
+                        <span class="font-mono text-amber-400/90">(${escapeHtml(v.matricula)})</span>
+                    </span>
+                `).join('');
+            }
+        }
+
+        function renderAnnouncements() {
+            const list = document.getElementById('announcements-list');
+            document.getElementById('announcements-count').textContent = appState.notices.length;
+
+            if (appState.notices.length === 0) {
+                list.innerHTML = `
+                    <div class="text-center py-10 text-slate-500">
+                        <i data-lucide="inbox" class="w-8 h-8 mx-auto mb-2 opacity-60"></i>
+                        <p class="text-sm">Nenhum comunicado publicado no momento.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            list.innerHTML = appState.notices.map(notice => {
+                let badgeStyle = "bg-slate-800 text-slate-300 border-slate-700";
+                if (notice.tag === 'Urgente') badgeStyle = "bg-red-950/90 text-red-300 border-red-500/40";
+                else if (notice.tag === 'Importante') badgeStyle = "bg-amber-950/90 text-amber-300 border-amber-500/40";
+                else if (notice.tag === 'Logística') badgeStyle = "bg-emerald-950/90 text-emerald-300 border-emerald-500/40";
+
+                return `
+                    <article class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-400/30 transition-all">
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${badgeStyle}">
+                                ${escapeHtml(notice.tag || 'Aviso')}
+                            </span>
+                            <span class="text-xs font-mono text-slate-400">${escapeHtml(notice.date || '')}</span>
+                        </div>
+                        <h3 class="font-bold text-white text-sm sm:text-base mb-1">${escapeHtml(notice.title)}</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line">${escapeHtml(notice.content)}</p>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // =====================================================================
+        // INTERAÇÕES DO COLABORADOR (ABAS, LOGIN E VOTAÇÃO ÚNICA)
+        // =====================================================================
+        window.switchTab = function(tabName) {
+            const tabVote = document.getElementById('tab-vote');
+            const tabResults = document.getElementById('tab-results');
+            const viewVote = document.getElementById('view-vote');
+            const viewResults = document.getElementById('view-results');
+
+            if (tabName === 'vote') {
+                tabVote.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-all cursor-pointer bg-gradient-to-r from-red-700 to-red-600 text-white shadow-md shadow-red-950/50";
+                tabResults.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-all cursor-pointer text-slate-400 hover:text-white hover:bg-slate-800/60";
+                viewVote.classList.remove('hidden');
+                viewResults.classList.add('hidden');
+            } else {
+                tabResults.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-all cursor-pointer bg-gradient-to-r from-emerald-700 to-emerald-600 text-white shadow-md shadow-emerald-950/50";
+                tabVote.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-all cursor-pointer text-slate-400 hover:text-white hover:bg-slate-800/60";
+                viewResults.classList.remove('hidden');
+                viewVote.classList.add('hidden');
+            }
+            lucide.createIcons();
+        };
+
+        window.handleLogin = function(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('input-name').value.trim();
+            const matriculaInput = document.getElementById('input-matricula').value.trim().toUpperCase();
+
+            if (nameInput.length < 3) {
+                showToast("Por favor, informe seu nome completo.", "error");
+                return;
+            }
+            if (!matriculaInput) {
+                showToast("O número de matrícula é obrigatório.", "error");
+                return;
+            }
+
+            loggedVoter = {
+                name: nameInput,
+                matricula: matriculaInput
+            };
+            selectedOptionId = null;
+
+            if (appState.votes[matriculaInput]) {
+                showToast(`Matrícula ${matriculaInput} identificada. Este voto já foi registrado!`, "info");
+            } else {
+                showToast(`Olá, ${nameInput.split(' ')[0]}! Escolha o local da confraternização.`, "success");
+            }
+
+            renderAll();
+        };
+
+        window.logoutUser = function() {
+            loggedVoter = null;
+            selectedOptionId = null;
+            document.getElementById('input-name').value = '';
+            document.getElementById('input-matricula').value = '';
+            switchTab('vote');
+            renderAll();
+            showToast("Sessão encerrada. Pronto para nova matrícula.", "info");
+        };
+
+        window.selectOption = function(optId) {
+            selectedOptionId = optId;
+            renderVotingArea();
+            lucide.createIcons();
+        };
+
+        window.submitVote = async function() {
+            if (!loggedVoter || !selectedOptionId) return;
+
+            const btn = document.getElementById('btn-submit-vote');
+            btn.disabled = true;
+            btn.innerHTML = '<span>Registrando voto...</span>';
+
+            if (sheetsWebAppUrl) {
+                await syncFromGoogleSheets(false);
+            }
+
+            if (appState.votes[loggedVoter.matricula]) {
+                showToast("Esta matrícula já votou anteriormente!", "error");
+                renderAll();
+                return;
+            }
+
+            const now = new Date();
+            const formattedTime = now.toLocaleDateString('pt-BR') + ' ' + now.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+            const chosenOpt = appState.poll.options.find(o => o.id === selectedOptionId);
+
+            const voteRecord = {
+                name: loggedVoter.name,
+                matricula: loggedVoter.matricula,
+                optionId: selectedOptionId,
+                optionText: chosenOpt ? chosenOpt.text : selectedOptionId,
+                timestamp: formattedTime
+            };
+
+            const updatedVotes = {
+                ...appState.votes,
+                [loggedVoter.matricula]: voteRecord
+            };
+
+            const ok = await saveStateToCloud(
+                { ...appState, votes: updatedVotes },
+                { action: "vote", vote: voteRecord }
+            );
+
+            if (ok) {
+                showToast(
+                    sheetsWebAppUrl
+                        ? "Voto natalino confirmado e salvo no Google Sheets!"
+                        : "Voto natalino confirmado com sucesso!",
+                    "success"
+                );
+            }
+        };
+
+        // =====================================================================
+        // PAINEL ADMINISTRATIVO (COMISSÃO DE FESTAS)
+        // =====================================================================
+        window.openAdminModal = function() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            if (isAdminAuthenticated) {
+                showAdminDashboard();
+            } else {
+                document.getElementById('admin-login-view').classList.remove('hidden');
+                document.getElementById('admin-dashboard-view').classList.add('hidden');
+                document.getElementById('admin-password-input').value = '';
+                setTimeout(() => document.getElementById('admin-password-input').focus(), 100);
+            }
+            lucide.createIcons();
+        };
+
+        window.closeAdminModal = function() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        };
+
+        function checkAdminSignature(rawPass) {
+            if (rawPass.length !== _COMISSAO_ACCESS_SIG.length) return false;
+            let mismatch = 0;
+            for (let i = 0; i < _COMISSAO_ACCESS_SIG.length; i++) {
+                mismatch |= (rawPass.charCodeAt(i) ^ _COMISSAO_SIG_MASK) ^ _COMISSAO_ACCESS_SIG[i];
+            }
+            return mismatch === 0;
+        }
+
+        window.verifyAdminPassword = function(event) {
+            event.preventDefault();
+            const pass = document.getElementById('admin-password-input').value;
+            if (checkAdminSignature(pass)) {
+                isAdminAuthenticated = true;
+                showAdminDashboard();
+                showToast("Acesso da Comissão liberado.", "success");
+            } else {
+                showToast("Chave de acesso inválida.", "error");
+            }
+        };
+
+        function showAdminDashboard() {
+            document.getElementById('admin-login-view').classList.add('hidden');
+            document.getElementById('admin-dashboard-view').classList.remove('hidden');
+            renderAdminNoticesList();
+            loadPollIntoAdminForm();
+            document.getElementById('admin-sheets-url').value = sheetsWebAppUrl;
+            updateSheetsStatusBadge(Boolean(sheetsWebAppUrl));
+            lucide.createIcons();
+        }
+
+        window.switchAdminTab = function(tab) {
+            ['notices', 'poll', 'sheets', 'data'].forEach(t => {
+                const btn = document.getElementById(`admin-tab-${t}`);
+                const panel = document.getElementById(`admin-panel-${t}`);
+                if (t === tab) {
+                    btn.className = "pb-3 text-sm font-bold border-b-2 border-amber-400 text-amber-400 cursor-pointer shrink-0";
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.className = "pb-3 text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-white cursor-pointer shrink-0";
+                    panel.classList.add('hidden');
+                }
+            });
+        };
+
+        window.saveSheetsUrl = async function() {
+            const url = document.getElementById('admin-sheets-url').value.trim();
+            sheetsWebAppUrl = url;
+            try {
+                if (url) localStorage.setItem(SHEETS_URL_STORAGE_KEY, url);
+                else localStorage.removeItem(SHEETS_URL_STORAGE_KEY);
+            } catch (e) {}
+
+            if (url) {
+                const ok = await syncFromGoogleSheets(true);
+                if (ok) {
+                    startAutoSync();
+                    await postToGoogleSheets({
+                        action: "saveConfig",
+                        poll: appState.poll,
+                        notices: appState.notices
+                    });
+                }
+            } else {
+                updateSheetsStatusBadge(false);
+                showToast("URL removida. Operando em armazenamento local.", "info");
+            }
+        };
+
+        function renderAdminNoticesList() {
+            const container = document.getElementById('admin-notices-list');
+            if (appState.notices.length === 0) {
+                container.innerHTML = '<p class="text-xs text-slate-500">Nenhum aviso cadastrado.</p>';
+                return;
+            }
+            container.innerHTML = appState.notices.map(n => `
+                <div class="flex items-center justify-between gap-3 p-3 bg-slate-950 border border-slate-800 rounded-xl">
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-white truncate">${escapeHtml(n.title)}</span>
+                            <span class="text-[10px] bg-slate-800 text-amber-300 px-2 py-0.5 rounded">${escapeHtml(n.tag)}</span>
+                        </div>
+                        <p class="text-xs text-slate-400 truncate mt-0.5">${escapeHtml(n.content)}</p>
+                    </div>
+                    <div class="flex items-center gap-1 shrink-0">
+                        <button onclick="editNotice('${n.id}')" class="p-1.5 text-amber-400 hover:bg-slate-800 rounded-lg cursor-pointer" title="Editar">
+                            <i data-lucide="pencil" class="w-4 h-4"></i>
+                        </button>
+                        <button onclick="deleteNotice('${n.id}')" class="p-1.5 text-rose-400 hover:bg-slate-800 rounded-lg cursor-pointer" title="Excluir">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        window.saveNotice = async function(event) {
+            event.preventDefault();
+            const id = document.getElementById('edit-notice-id').value;
+            const title = document.getElementById('notice-title').value.trim();
+            const tag = document.getElementById('notice-tag').value;
+            const content = document.getElementById('notice-content').value.trim();
+            const today = new Date().toLocaleDateString('pt-BR');
+
+            let updatedNotices = [...appState.notices];
+            if (id) {
+                updatedNotices = updatedNotices.map(n => n.id === id ? { ...n, title, tag, content } : n);
+                showToast("Comunicado atualizado!", "success");
+            } else {
+                updatedNotices.unshift({
+                    id: 'not_' + Date.now(),
+                    title,
+                    tag,
+                    date: today,
+                    content
+                });
+                showToast("Novo aviso publicado no mural!", "success");
+            }
+
+            resetNoticeForm();
+            await saveStateToCloud(
+                { ...appState, notices: updatedNotices },
+                { action: "saveConfig", poll: appState.poll, notices: updatedNotices }
+            );
+        };
+
+        window.editNotice = function(id) {
+            const notice = appState.notices.find(n => n.id === id);
+            if (!notice) return;
+            document.getElementById('edit-notice-id').value = notice.id;
+            document.getElementById('notice-title').value = notice.title;
+            document.getElementById('notice-tag').value = notice.tag;
+            document.getElementById('notice-content').value = notice.content;
+            document.getElementById('notice-form-title').textContent = "Editando Comunicado";
+            document.getElementById('btn-cancel-edit-notice').classList.remove('hidden');
+        };
+
+        window.resetNoticeForm = function() {
+            document.getElementById('edit-notice-id').value = '';
+            document.getElementById('notice-title').value = '';
+            document.getElementById('notice-tag').value = 'Importante';
+            document.getElementById('notice-content').value = '';
+            document.getElementById('notice-form-title').textContent = "Novo Comunicado Natalino";
+            document.getElementById('btn-cancel-edit-notice').classList.add('hidden');
+        };
+
+        window.deleteNotice = async function(id) {
+            const updatedNotices = appState.notices.filter(n => n.id !== id);
+            await saveStateToCloud(
+                { ...appState, notices: updatedNotices },
+                { action: "saveConfig", poll: appState.poll, notices: updatedNotices }
+            );
+            showToast("Comunicado removido.", "info");
+        };
+
+        function loadPollIntoAdminForm() {
+            document.getElementById('admin-poll-question').value = appState.poll.question;
+            document.getElementById('admin-poll-desc').value = appState.poll.description || '';
+            const container = document.getElementById('admin-options-container');
+            container.innerHTML = '';
+            appState.poll.options.forEach(opt => {
+                addAdminOptionField(opt.text, opt.id);
+            });
+        }
+
+        window.addAdminOptionField = function(value = '', id = null) {
+            const container = document.getElementById('admin-options-container');
+            const optId = id || 'opt_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
+            const row = document.createElement('div');
+            row.className = "flex items-center gap-2";
+            row.innerHTML = `
+                <input type="text" data-opt-id="${optId}" value="${escapeHtml(value)}" placeholder="Nome do Local — Atrações" 
+                    class="admin-opt-input flex-1 px-3 py-2 text-sm bg-slate-950 border border-slate-700 rounded-lg text-white">
+                <button type="button" onclick="this.parentElement.remove()" class="p-2 text-slate-400 hover:text-rose-400 cursor-pointer" title="Remover local">
+                    <i data-lucide="x-circle" class="w-4 h-4"></i>
+                </button>
+            `;
+            container.appendChild(row);
+            lucide.createIcons();
+        };
+
+        window.savePollConfig = async function() {
+            const question = document.getElementById('admin-poll-question').value.trim();
+            const description = document.getElementById('admin-poll-desc').value.trim();
+            const inputs = document.querySelectorAll('.admin-opt-input');
+            
+            const options = [];
+            inputs.forEach(inp => {
+                const text = inp.value.trim();
+                if (text) {
+                    options.push({
+                        id: inp.getAttribute('data-opt-id'),
+                        text
+                    });
+                }
+            });
+
+            if (!question) {
+                showToast("O título da votação não pode ficar vazio.", "error");
+                return;
+            }
+            if (options.length < 2) {
+                showToast("Cadastre pelo menos 2 locais para votação.", "error");
+                return;
+            }
+
+            await saveStateToCloud(
+                { ...appState, poll: { question, description, options } },
+                { action: "saveConfig", poll: { question, description, options }, notices: appState.notices }
+            );
+            showToast("Locais e pauta atualizados com sucesso!", "success");
+        };
+
+        window.showResetConfirm = function() {
+            document.getElementById('btn-ask-reset').classList.add('hidden');
+            const sure = document.getElementById('reset-sure-actions');
+            sure.classList.remove('hidden');
+            sure.classList.add('flex');
+        };
+
+        window.cancelResetConfirm = function() {
+            document.getElementById('btn-ask-reset').classList.remove('hidden');
+            const sure = document.getElementById('reset-sure-actions');
+            sure.classList.add('hidden');
+            sure.classList.remove('flex');
+        };
+
+        window.confirmResetVotes = async function() {
+            selectedOptionId = null;
+            await saveStateToCloud(
+                { ...appState, votes: {} },
+                { action: "resetVotes" }
+            );
+            cancelResetConfirm();
+            showToast("Urna zerada! Todas as matrículas estão liberadas.", "info");
+        };
+
+        window.exportResultsCSV = function() {
+            const votesArray = Object.values(appState.votes);
+            let csv = "\uFEFF";
+            csv += "CONFRATERNIZACAO DE NATAL NOC 2026 - RELATORIO DE VOTACAO\n";
+            csv += `Pauta;"${appState.poll.question.replace(/"/g, '""')}"\n`;
+            csv += `Total de Votos;${votesArray.length}\n\n`;
+            csv += "Local Concorrente;Quantidade de Votos;Porcentagem\n";
+
+            appState.poll.options.forEach(opt => {
+                const count = votesArray.filter(v => v.optionId === opt.id).length;
+                const pct = votesArray.length > 0 ? ((count / votesArray.length) * 100).toFixed(1) + "%" : "0%";
+                csv += `"${opt.text.replace(/"/g, '""')}";${count};${pct}\n`;
+            });
+
+            csv += "\nLISTA DE PRESENCA (MATRICULAS QUE VOTARAM)\n";
+            csv += "Matricula;Nome Completo;Data/Hora\n";
+            votesArray.forEach(v => {
+                csv += `"${v.matricula}";"${v.name.replace(/"/g, '""')}";"${v.timestamp}"\n`;
+            });
+
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `votacao_natal_noc_${new Date().toISOString().slice(0,10)}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast("Relatório CSV baixado com sucesso!", "success");
+        };
+
+        // =====================================================================
+        // UTILITÁRIOS (TOASTS E SEGURANÇA XSS)
+        // =====================================================================
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            let colors = "bg-slate-900 text-white border-slate-700";
+            let icon = "info";
+            if (type === 'success') {
+                colors = "bg-emerald-950 text-emerald-200 border-emerald-500/50";
+                icon = "check-circle";
+            } else if (type === 'error') {
+                colors = "bg-red-950 text-red-200 border-red-500/50";
+                icon = "alert-circle";
+            }
+
+            toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl shadow-2xl border text-sm font-medium animate-fade-in ${colors}`;
+            toast.innerHTML = `
+                <i data-lucide="${icon}" class="w-5 h-5 shrink-0 text-amber-400"></i>
+                <span>${escapeHtml(message)}</span>
+            `;
+
+            container.appendChild(toast);
+            lucide.createIcons();
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(8px)';
+                toast.style.transition = 'all 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        window.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>
